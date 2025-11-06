@@ -1,0 +1,275 @@
+/* --------------------------- REINICIO GENERAL --------------------------- */
+/* Quita márgenes y rellenos por defecto para tener un control total del diseño */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* --------------------------- ENCABEZADO Y NAVEGACIÓN --------------------------- */
+/* Estilo del encabezado principal */
+header {
+  background-color: black;
+  color: white;
+  padding: 10px;
+}
+
+/* Configuración del menú de navegación */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Contenedor con los logotipos superiores */
+.cabezera {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Logo principal de la página */
+.logo {
+  width: 200px;
+  height: 100px;
+}
+
+/* Segundo logo (acompaña al principal) */
+.post_logo {
+  width: 400px;
+  height: 75px;
+}
+
+/* Menú con los enlaces principales */
+.menu {
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: larger;
+  margin-right: 50px;
+}
+
+/* Lista del menú (sin viñetas y con espacio entre enlaces) */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+}
+
+/* Estilo de los enlaces del menú */
+nav ul li a {
+  display: block;
+  padding: 10px 20px;
+  text-decoration: none;
+  color: white;
+}
+
+/* --------------------------- SECCIÓN IMAGEN DE PORTADA --------------------------- */
+/* Contenedor de la imagen principal */
+.seccionImagenPortada {
+  position: relative;
+  width: 100%;
+  height: 500px;
+}
+
+/* Imagen grande que aparece de fondo */
+.imagenGrandeBajo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(30%);
+}
+
+/* Logo transparente centrado encima de la imagen */
+.logoTransparente {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 500px;
+  height: auto;
+}
+
+/* --------------------------- CONTENIDO PRINCIPAL --------------------------- */
+/* Fondo general del contenido */
+main {
+  background-color: #222;
+}
+
+/* --------------------------- SECCIÓN PRINCIPAL --------------------------- */
+/* Contenedor que organiza los elementos principales */
+.seccion1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin: 40px;
+  margin-bottom: 0;
+  flex-wrap: wrap;
+}
+
+/* Contenedor donde va el texto informativo */
+.ContenedorInformacion {
+  flex: 1 1 60%;
+  background-color: #222;
+  border-radius: 30px;
+}
+
+/* Título principal de la sección */
+#Título2 {
+  margin: 30px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: #fff;
+}
+
+/* Texto y listas dentro del contenedor informativo */
+.ContenedorInformacion p,
+.ContenedorInformacion ul {
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: large;
+  color: #fff;
+  padding: 20px;
+}
+
+.ContenedorInformacion ul {
+  margin-left: 20px;
+}
+
+/* --------------------------- IMÁGENES DE INSTRUMENTOS --------------------------- */
+/* Contenedor donde se muestran las imágenes de guitarras, bajos y pedales */
+.ContenedorInstrumentos {
+  display: flex;
+  align-items: baseline;
+}
+
+/* Espaciado y efecto al pasar el ratón por las imágenes */
+.ContenedorInstrumentos img {
+  padding: 40px;
+  cursor: pointer;
+  transition: transform 0.5s ease;
+}
+
+/* Agranda la imagen cuando el usuario pasa el ratón encima */
+.ContenedorInstrumentos img:hover {
+  transform: scale(1.1);
+}
+
+/* Tamaños específicos de las imágenes principales */
+.guitarraJackson {
+  width: 325px;
+  height: 550px;
+  filter: saturate(80%);
+}
+
+.bajoLtd {
+  width: 250px;
+  height: 550px;
+}
+
+.pedalDrop {
+  width: 425px;
+  height: 425px;
+  margin-top: 50px;
+}
+
+/* --------------------------- PERSONA CON GUITARRA --------------------------- */
+/* Contenedor para la imagen lateral */
+.ContenedorPersona {
+  flex: 1 1 40%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+}
+
+/* Imagen de la persona con guitarra */
+.personaConGuitarra {
+  width: 700px;
+  height: auto;
+  filter: brightness(70%) grayscale(100%);
+}
+
+/* --------------------------- PIE DE PÁGINA --------------------------- */
+/* Parte inferior de la página */
+footer {
+  background-color: black;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+/* Logo en el pie de página */
+.logo_footer {
+  width: 200px;
+  height: 100px;
+  display: block;
+  margin: 0 auto 10px;
+}
+
+/* --------------------------- GUITARRAS / BAJOS --------------------------- */
+/* Sección que contiene las tablas de guitarras o bajos */
+.GaleriaYTexto {
+  color: #fff;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: large;
+  margin: 40px auto;
+  background-color: rgb(22, 22, 22);
+  border-radius: 30px;
+  align-content: center;
+  max-width: 2000px;
+  padding: 30px;
+  text-align: left;
+}
+
+/* Espaciado de las tablas dentro de la galería */
+.GaleriaYTexto table {
+  padding: 30px;
+  padding-right: 60px;
+}
+
+/* Estilo de las imágenes dentro de la tabla */
+.GaleriaYTexto img {
+  width: auto;
+  height: 500px;
+  padding: 30px;
+  padding-right: 100px;
+  padding-left: 70px;
+  transition: transform 0.5s ease;
+}
+
+/* Efecto zoom en las imágenes */
+.GaleriaYTexto img:hover {
+  transform: scale(1.1);
+}
+
+/* --------------------------- PEDALES --------------------------- */
+/* Sección especial para los pedales de guitarra */
+.GaleriaYTextoPedales {
+  color: #fff;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: large;
+  margin: 40px auto;
+  background-color: rgb(22, 22, 22);
+  border-radius: 30px;
+  align-content: center;
+  max-width: 2000px;
+  padding: 30px;
+  text-align: left;
+}
+
+/* Ajuste del espacio interno de la tabla de pedales */
+.GaleriaYTextoPedales table {
+  padding: 0px;
+  padding-right: 60px;
+}
+
+/* Imágenes dentro de la tabla de pedales */
+.GaleriaYTextoPedales img {
+  width: 420px;
+  height: auto;
+  padding: 20px;
+  padding-right: 50px;
+  padding-left: 30px;
+  transition: transform 0.5s ease;
+}
+
+/* Efecto zoom al pasar el ratón por encima */
+.GaleriaYTextoPedales img:hover {
+  transform: scale(1.1);
+}
